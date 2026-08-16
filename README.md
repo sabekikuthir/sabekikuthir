@@ -1,5 +1,7 @@
 <div align="center">
 
+<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/32d81d11-2c45-42d2-bd2e-b76c3542dbe2" />
+
 # 🏺 সাবেকি কুঠির | Sabeki Kuthir
 
 ### Rooted in Bengal. Crafted with Tradition. Inspired by Art.
@@ -102,14 +104,27 @@ Built with:
 
 ---
 
-## 📸 Connect With Us
+<div align="center">
 
-### Social Media
+## 🌐 Connect With Us
 
-- Facebook: @sabekikuthir
-- Instagram: @sabekikuthir
-- YouTube: @sabekikuthir
-- WhatsApp Business: Coming Soon
+<a href="https://facebook.com/sabekikuthir">
+  <img src="https://img.shields.io/badge/Facebook-Sabeki%20Kuthir-1877F2?style=for-the-badge&logo=facebook&logoColor=white" />
+</a>
+
+<a href="https://instagram.com/sabekikuthir">
+  <img src="https://img.shields.io/badge/Instagram-@sabekikuthir-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
+</a>
+
+<a href="https://youtube.com/@sabekikuthir">
+  <img src="https://img.shields.io/badge/YouTube-@sabekikuthir-FF0000?style=for-the-badge&logo=youtube&logoColor=white" />
+</a>
+
+<a href="#">
+  <img src="https://img.shields.io/badge/WhatsApp-Business-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" />
+</a>
+
+</div>
 
 ---
 
